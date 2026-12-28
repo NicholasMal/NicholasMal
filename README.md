@@ -16,4 +16,4 @@ I built a bridge that lets Python strategies written for **MetaTrader 5** run on
 
 I’m open to engineering roles and projects with trading firms, fintech teams and independent traders.
 
-Tell me what you’re building → 📩 [nicholasmaloba07@gmail.com](mailto:nicholasmaloba07@gmail.com)
+Tell me what you’re building → 📩 [nicholasmaloba07@gmail.com](mailto:nicholasmaloba07@gmail.com) · 𝕏 [@NickyM29559](https://x.com/NickyM29559)
