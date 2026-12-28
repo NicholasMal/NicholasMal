@@ -2,8 +2,7 @@
 
 **Software Engineer & Algorithmic Trader**
 
-I trade FX and write the Python software behind my strategies, from the first backtest to the risk checks before an order goes out.
-
+I build automated FX systems in Python, from backtesting and risk controls to order execution.
 
 ### Example of Build
 I built a Python adapter that lets my MetaTrader 5 strategies use the cTrader Open API without changing the trading rules. It handles differences in broker clocks, currency conversion and overnight fees.
