@@ -1,40 +1,24 @@
-# Hi there, I'm NicholasMal! 👋
+# Nicholas Maloba
 
-Welcome to my GitHub profile! I'm a passionate software developer with a keen interest in open-source projects and innovative technologies. Here's a bit about me:
+I’m an independent algorithmic trading researcher and software developer based in Kenya. I build Python tools to test ideas about currencies, interest rates and market structure.
 
-## 🚀 About Me
+## A question I’m working on
 
-- 💻 **Software Developer**
-- 🌱 **Currently Learning:** Advanced algorithms, cloud computing, and DevOps practices.
-- 👯 **Looking to Collaborate On:** Open-source projects, hackathons, and innovative tech solutions.
-- 🤔 **Seeking Help With:** Scaling applications and optimizing performance.
-- 💬 **Ask Me About:** Python, JavaScript, web development, and software architecture.
-- 📫 **How to Reach Me:** nicholasmaloba07@gmail.com
-- ⚡ **Fun Fact:** I'm an avid gamer and love exploring new tech gadgets.
+**What tells us more about the next move in price: traders building up an unusually large position or starting to unwind it?**
 
-## 🔧 Technologies & Tools
+That question came out of my Arena research notes on Treasury futures and the Commitments of Traders (COT) reports. One detail matters for the backtest: I’d use the date each report became public, not the date it describes. Otherwise, the strategy gets to see the data before a trader could.
 
-- **Languages:** Python, JavaScript, TypeScript, Java, C++
-- **Web Development:** HTML, CSS, React, Node.js, Express
-- **Databases:** MySQL, PostgreSQL, MongoDB
-- **Tools & Platforms:** Git, Docker, Kubernetes, AWS, Azure
+## What I build
 
-## 📈 GitHub Stats
+- **Market data tools** to turn ticks into candles and check for gaps around the London and New York sessions.
+- **Backtests** to measure how spreads, commissions and overnight fees change a strategy’s results on unseen data.
+- **Broker adapters** so I can run the same Python strategy against cTrader and MetaTrader 5 and compare the trades it produces.
 
-![NicholasMal's GitHub stats](https://github-readme-stats.vercel.app/api?username=NicholasMal&show_icons=true&theme=radical)
+I test on demo accounts. My trading code and full research notes are private.
 
-## 🌟 Featured Projects
+## Public projects
 
-- **[Project alpha](https://github.com/NicholasMal/alpha):** first pushed project. 
-- **[Another Project](https://github.com/NicholasMal/another-project):** Brief description of the project. (replace with your actual project details)
+- [Mama Ramsey’s Dishes](https://github.com/NicholasMal/mamaRamseyDishes) — a restaurant website with a menu, gallery and reservation section.
+- [Alpha](https://github.com/NicholasMal/alpha) — my first GitHub project, where I practiced HTML links, lists and page structure.
 
-## 📫 Connect with Me
-
-- **LinkedIn:** [Your LinkedIn Profile](https://www.linkedin.com/in/your-profile)
-- **Twitter:** [@YourTwitterHandle](https://twitter.com/your-handle)
-
-Feel free to explore my repositories and contribute to any projects that interest you. Let's build something amazing together!
-<!---
-NicholasMal/NicholasMal is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I’m happy to compare notes on Python, market data quality and backtesting. [Email me](mailto:nicholasmaloba07@gmail.com).
