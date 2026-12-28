@@ -1,19 +1,32 @@
-![Nicholas Maloba | Software Engineer × Algorithmic Trader](./assets/nicholas-maloba.png)
+## Nicholas Maloba <img align="right" src="./assets/nm.png" width="52" height="52" alt="NM">
 
-### I write software for the markets I trade. 💻📈
+**Software Engineer & Algorithmic Trader**
 
-I build automated FX systems in Python, from backtesting and risk controls to order execution. When the spread eats the edge, the best line of code in the strategy might just be `return`.
+I trade FX and write the Python software behind my strategies, from the first backtest to the risk checks before an order goes out.
 
-Show me two charts that look almost identical and tell me why you’d trade one but pass on the other. That difference is what I turn into code and test against years of market data.
+My favourite part of a trading rule is **“except when…”** 👀
 
-### A recent build 🚀
+Say EUR/USD breaks above the Asian session high at the London open, then falls back into range. Would I still go short on a US payrolls day? I test those exceptions out of sample, with spreads, commissions and slippage included.
 
-I built a bridge that lets Python strategies written for **MetaTrader 5** run on **cTrader** without changing the trading rules. In side-by-side historical replays, **all 984 trades matched.**
+### MetaTrader 5 → cTrader
 
-`Python` · `NumPy` · `pandas` · `SQL` · `Linux` · `Docker`
+I built a Python adapter that lets my MetaTrader 5 strategies use the cTrader Open API without changing the trading rules. It handles differences in broker clocks, currency conversion and overnight fees.
 
-### Let’s work together 🤝
+I ran four historical replays with and without the adapter. For **all 984 simulated trades**, both versions took the same side and entered and exited on the same bars.
 
-I’m open to engineering roles and projects with trading firms, fintech teams and independent traders.
+<details>
+<summary><strong>Why I don’t retry orders blindly</strong></summary>
 
-Tell me what you’re building → 📩 [nicholasmaloba07@gmail.com](mailto:nicholasmaloba07@gmail.com) · 𝕏 [@NickyM29559](https://x.com/NickyM29559)
+A timeout tells me I didn’t get a reply. The broker may have filled the order, and sending it again could double my position.
+
+In one of the adapter’s 126 offline tests, I make the simulated broker go silent. The test checks that the adapter reports a timeout and sends exactly one order request.
+
+</details>
+
+`Python` · `pandas` · `NumPy` · `SQL` · `Linux` · `Docker`
+
+### Let’s talk 🤝
+
+I’m open to engineering roles with trading firms and fintech teams. If you’re an independent trader, tell me which part of your strategy you still run by hand.
+
+📩&nbsp;[nicholasmaloba07@gmail.com](mailto:nicholasmaloba07@gmail.com) &nbsp; 𝕏&nbsp;[@NickyM29559](https://x.com/NickyM29559)
